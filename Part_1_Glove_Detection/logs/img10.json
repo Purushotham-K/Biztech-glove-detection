@@ -1,0 +1,25 @@
+{
+  "filename": "img14.jpg",
+  "detections": [
+    {
+      "label": "bare_hand",
+      "confidence": 0.84,
+      "bbox": [
+        1507,
+        805,
+        2098,
+        1872
+      ]
+    },
+    {
+      "label": "bare_hand",
+      "confidence": 0.83,
+      "bbox": [
+        896,
+        660,
+        1767,
+        1812
+      ]
+    }
+  ]
+}

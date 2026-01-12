@@ -1,0 +1,15 @@
+{
+  "filename": "img8.jpg",
+  "detections": [
+    {
+      "label": "bare_hand",
+      "confidence": 0.74,
+      "bbox": [
+        91,
+        56,
+        333,
+        258
+      ]
+    }
+  ]
+}

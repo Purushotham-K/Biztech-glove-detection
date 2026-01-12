@@ -1,0 +1,65 @@
+{
+  "filename": "img6.jpg",
+  "detections": [
+    {
+      "label": "bare_hand",
+      "confidence": 0.89,
+      "bbox": [
+        1949,
+        823,
+        3510,
+        3809
+      ]
+    },
+    {
+      "label": "bare_hand",
+      "confidence": 0.85,
+      "bbox": [
+        5550,
+        1670,
+        5931,
+        2592
+      ]
+    },
+    {
+      "label": "bare_hand",
+      "confidence": 0.65,
+      "bbox": [
+        1,
+        2920,
+        1131,
+        3740
+      ]
+    },
+    {
+      "label": "bare_hand",
+      "confidence": 0.55,
+      "bbox": [
+        4737,
+        1573,
+        5596,
+        2245
+      ]
+    },
+    {
+      "label": "bare_hand",
+      "confidence": 0.53,
+      "bbox": [
+        0,
+        3377,
+        826,
+        3976
+      ]
+    },
+    {
+      "label": "bare_hand",
+      "confidence": 0.52,
+      "bbox": [
+        384,
+        1911,
+        629,
+        2149
+      ]
+    }
+  ]
+}
